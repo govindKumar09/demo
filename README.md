@@ -1,5 +1,5 @@
 # demo
 This is for Git Demo
 
-#Teacher 
+# Teacher 
 MM. Gore
